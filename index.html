@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Bite Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>Royal Bite</h1>
+        <ul>
+            <li><button onclick="showSection('home')">Home</button></li>
+            <li><button onclick="showSection('about')">About Us</button></li>
+            <li><button onclick="showSection('menu')">Menu</button></li>
+            <li><button onclick="showSection('contact')">Contact</button></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="content">
+                <h2>Welcome To Royal Bite Restaurant</h2>
+                <p>Enjoy Delicious Food With Premium Taste</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+<section id="about" class="page">
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="about.jpeg" alt="Restaurant">
+        </div>
+
+        <div class="about-content">
+            <h2>About Royal Bite</h2>
+
+            <p>
+                Welcome to Royal Bite Restaurant, where taste meets quality!
+                We provide delicious food made with fresh ingredients and
+                premium flavors. Our restaurant is designed to give customers
+                a comfortable and enjoyable dining experience.
+            </p>
+
+            <p>
+                At Royal Bite, we believe food is not just about eating,
+                its about creating happy memories with family and friends.
+                We offer a variety of tasty dishes including burgers,
+                pizza, grilled chicken, pasta, desserts, and refreshing drinks.
+            </p>
+
+            <p>
+                Our mission is to serve fresh, hygienic, and flavorful food
+                with excellent customer service in a warm atmosphere.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- Menu -->
+    <section id="menu" class="page">
+        <h2 class="title">Our Menu</h2>
+
+        <div class="menu-box">
+
+            <div class="card">
+                <img src="burger.jpeg">
+                <h3>Burger</h3>
+                <p>₹199</p>
+            </div>
+
+            <div class="card">
+                <img src="pizza.jpeg">
+                <h3>Pizza</h3>
+                <p>₹299</p>
+            </div>
+
+            <div class="card">
+                <img src="chicken.jpeg">
+                <h3>Chicken Grill</h3>
+                <p>₹399</p>
+            </div>
+
+            <div class="card">
+                <img src="pasta.jpeg">
+                <h3>Pasta</h3>
+                <p>₹249</p>
+            </div>
+
+            <div class="card">
+                <img src="sandwich.jpeg">
+                <h3>Sandwich</h3>
+                <p>₹149</p>
+            </div>
+
+            <div class="card">
+                <img src="fries.jpeg">
+                <h3>French Fries</h3>
+                <p>₹99</p>
+            </div>
+
+            <div class="card">
+                <img src="drink.jpeg">
+                <h3>Cold Drink</h3>
+                <p>₹79</p>
+            </div>
+
+            <div class="card">
+                <img src="desert.jpeg">
+                <h3>Dessert</h3>
+                <p>₹159</p>
+            </div>
+
+        </div>
+    </section>
+
+    
+     <!-- Contact -->
+<section id="contact" class="page">
+    <div class="contact-container">
+
+        <h2>Contact Us</h2>
+        <p class="contact-text">
+            Feel free to contact Royal Bite Restaurant
+        </p>
+
+        <div class="contact-card">
+            <h3>📍 Address</h3>
+            <p>Royal Bite Restaurant, Chennai</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>📞 Phone</h3>
+            <p>+91 9876123451</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>📧 Email</h3>
+            <p>royalbite@gmail.com</p>
+        </div>
+
+    </div>
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

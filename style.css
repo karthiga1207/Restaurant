@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+    overflow:hidden;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#111;
+}
+
+nav h1{
+    color:gold;
+    font-size:32px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+nav button{
+    background:none;
+    border:none;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+nav button:hover{
+    color:gold;
+}
+
+.page{
+    display:none;
+    height:calc(100vh - 80px);
+    padding:30px;
+}
+
+.active{
+    display:block;
+}
+
+.hero{
+    height:100%;
+    background:url('food.jpeg') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-radius:15px;
+}
+
+.content h2{
+    font-size:50px;
+    color:gold;
+}
+
+.content p{
+    font-size:22px;
+}
+
+ 
+
+.box h2,
+.title,
+.contact-box h2{
+    color:gold;
+    margin-bottom:15px;
+}
+
+.menu-box{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#222;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card p{
+    color:gold;
+}
+
+/* Contact Section */
+
+.contact-container{
+    text-align:center;
+    padding:40px;
+}
+
+.contact-container h2{
+    color:gold;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.contact-text{
+    font-size:18px;
+    margin-bottom:30px;
+    color:#ddd;
+}
+
+.contact-card{
+    background:#1c1c1c;
+    width:400px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(255,215,0,0.3);
+}
+
+.contact-card h3{
+    color:gold;
+    margin-bottom:10px;
+}
+
+.contact-card p{
+    font-size:18px;
+}
+/* About Section */
+
+.about-container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    padding:40px;
+    height:100%;
+}
+
+.about-image img{
+    width:450px;
+    height:500px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.about-content{
+    width:50%;
+}
+
+.about-content h2{
+    color:gold;
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
